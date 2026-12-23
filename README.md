@@ -13,7 +13,7 @@ I used to read documentation and write code, but now I write documentation and r
 
 <a href="https://zinn.sh/"><img src="https://res.cloudinary.com/drwbqceye/image/upload/f_auto,q_auto,w_1200/v1798030295/homepage-social-card_lq2mzh.png" alt="Zinn: one board for all your agents" width="760" /></a>
 
-An experimental kanban workflow in the terminal. I use it every day to track its own development alongside my other projects and work.
+Task management tooling to be used in tandem with coding agents. It's quite flexible for shared work that can be tracked fully locally. I use Zinn to track Zinn's development as well as for any kind of projects I work on daily.
 
 [Website](https://zinn.sh/) · [Source](https://github.com/yethranayeh/zinn) · [npm](https://www.npmjs.com/package/@zinn-dev/cli)
 
