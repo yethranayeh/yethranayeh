@@ -11,7 +11,7 @@ I used to read documentation and write code, but now I write documentation and r
 
 ## ZINN
 
-<a href="https://zinn.sh/"><img src="https://zinn.sh/social/zinn.png" alt="ZINN: a kanban workflow in the terminal" width="760" /></a>
+<a href="https://zinn.sh/"><img src="https://res.cloudinary.com/drwbqceye/image/upload/f_auto,q_auto,w_1200/v1798030295/homepage-social-card_lq2mzh.png" alt="Zinn: one board for all your agents" width="760" /></a>
 
 An experimental kanban workflow in the terminal. I use it every day to track its own development alongside my other projects and work.
 
